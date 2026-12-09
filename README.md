@@ -2,21 +2,23 @@
 
 Building local-first AI memory systems & tactile cross-domain instruments.
 
-I work on two connected tracks:
-1. **Stateful Agent Memory & Orchestration** — local-first knowledge compilers, skill routing, and inspectable plain-text workflows that outlive single chat sessions.
-2. **Cross-Domain Instruments** — small, tactile software and hardware tools across audio, optics, photography, and spatial interfaces, built with physical craft rather than SaaS templates.
+I work across two areas:
+1. **Stateful Agent Memory & Knowledge Compilers** — local plain-text memory architectures focused on fighting context rot, epistemic dependency decay, and cross-domain structural retrieval without heavy graph-database overhead.
+2. **Tactile Cross-Domain Instruments** — small software and spatial tools across optics, photography, atmospheric geometry, and audio, built primarily for my own day-to-day craft.
 
 ---
 
-#### Public Now
+#### Active R&D
 
-- **[agent-skill-atlas](https://github.com/draculavan/agent-skill-atlas)** — A local-first, metadata-only visual atlas for inspecting, searching, and auditing local AI agent skills across Codex, Claude Code, and Cursor without uploading private instructions.
+- **Second Brain V2 (Memory Metabolism & Structural Collision Engine)** — Local Markdown + LanceDB knowledge compiler exploring delta-surprise intake gating, source-span cascade muting, multilingual ONNX retrieval, and de-nouned structural analogy indexing.
 
-#### In Cleanroom Prep (Upcoming Open-Source Releases)
+#### Personal Weekend Instruments (MIT, As-Is)
 
-- **Second Brain V2** — A local-first knowledge compiler combining Markdown wiki synthesis, hybrid BM25 + multi-granularity LanceDB retrieval, cross-domain structural collision, nightly "dream" pruning, long-book cold storage, and a 60fps optical-bokeh WebGL2 spatial cockpit.
-- **New Species Studio** — An indie R&D lab and diegetic 3D research shelf turning real community friction across field recording, astrophotography, reading, and desktop robotics into 72-hour playable prototypes.
+Small full-stack tools I built to scratch my own photography itches, open-sourced as-is in case the plumbing helps someone else:
+
+- **[marc-photo](https://github.com/draculavan/marc-photo)** — Personal iPhone pocket darkroom PWA: zero sliders, 2x2 contact-sheet blind sampling, strict mother-frame (`Image 1`) re-sourcing streamed over Cloudflare West-US Durable Objects, and browser-side EXIF weld-back.
+- **[zhuying-sky-atlas](https://github.com/draculavan/zhuying-sky-atlas)** — Personal four-in-one sky & terrain forecast map (afterglow clouds, Earth-curvature alpine golden-peak sightlines, 360° Milky Way horizon, and dual-pole NOAA aurora snapshots) running on static binary NWP cubes.
 
 ---
 
-*Code and notes are published as each module is stripped of personal paths and verified across platforms. Issues and technical discussions are welcome on any public repository.*
+*Issues and technical notes on optics, local-first agent memory, and spatial tooling are always welcome.*
