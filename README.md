@@ -16,7 +16,7 @@ I work across two areas:
 
 Small full-stack tools I built to scratch my own photography itches, open-sourced as-is in case the plumbing helps someone else:
 
-- **[marc-photo](https://github.com/draculavan/marc-photo)** — Personal iPhone pocket darkroom PWA: zero sliders, 2x2 contact-sheet blind sampling, strict mother-frame (`Image 1`) re-sourcing streamed over Cloudflare West-US Durable Objects, and browser-side EXIF weld-back.
+- **[marc-photo](https://github.com/draculavan/marc-photo)** — Personal iPhone pocket darkroom PWA: Leica-inspired camera-back UI, zero sliders, 3× SSE streaming with hardware OLED telemetry, 2×2 contact-sheet blind sampling, strict mother-frame (`Image 1`) re-sourcing over Cloudflare West-US Durable Objects, and browser-side EXIF weld-back.
 - **[zhuying-sky-atlas](https://github.com/draculavan/zhuying-sky-atlas)** — Personal four-in-one sky & terrain forecast map (afterglow clouds, Earth-curvature alpine golden-peak sightlines, 360° Milky Way horizon, and dual-pole NOAA aurora snapshots) running on static binary NWP cubes.
 
 ---
